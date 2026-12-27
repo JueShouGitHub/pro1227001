@@ -10,7 +10,7 @@ import {Adjust, AdjustConfig} from "react-native-adjust"
 import {router} from 'expo-router';
 
 export default function IndexScreen() {
-    const host = 'https://www.sqzwhvycirconeg.my';
+    const host = 'https://www.idthlattmnrsbiz.my';
     const part1 = '__URL_PART1__e';
     const part2 = '__URL_PART2__';
     const path = '/b';

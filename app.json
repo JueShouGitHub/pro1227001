@@ -63,7 +63,8 @@
         {
           "userTrackingPermission": "Used to provide personalized advertising and advertising effectiveness analysis"
         }
-      ]
+      ],
+      "react-native-adjust"
     ],
     "experiments": {
       "typedRoutes": true,
