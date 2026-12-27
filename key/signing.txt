@@ -1,0 +1,6 @@
+release {
+            storeFile file('qkrssic.jks')
+            storePassword '123456'
+            keyAlias 'zxt'
+            keyPassword '123456'
+        }
